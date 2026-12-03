@@ -1,0 +1,18 @@
+MARUTI SUZUKI FY 2024-25 — POWER BI DAX MEASURES
+Create these measures after loading the Excel workbook.
+
+Total Sales = SUM(Monthly_Sales[Total_Sales_Units])
+
+Domestic Sales = SUM(Monthly_Sales[Domestic_PV_LCV_Units])
+
+OEM Sales = SUM(Monthly_Sales[Sales_to_Other_OEM_Units])
+
+Exports = SUM(Monthly_Sales[Exports_Units])
+
+Domestic Including OEM = SUM(Monthly_Sales[Domestic_Including_OEM_Units])
+
+Export Share % = DIVIDE([Exports], [Total Sales], 0)
+
+Domestic Share % = DIVIDE([Domestic Including OEM], [Total Sales], 0)
+
+FY Total Sales = SUM(Annual_KPIs[FY2024_25_Units])

@@ -1,5 +1,5 @@
 # Maruti Suzuki Sales Performance Dashboard | FY 2024-25
-[dashhboard.png]
+dashhboard.png
 An interactive Power BI dashboard built from Maruti Suzuki India Ltd.'s official FY 2024-25 sales disclosures.
 
 

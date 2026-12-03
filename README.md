@@ -2,7 +2,8 @@
 
 An interactive Power BI dashboard built from Maruti Suzuki India Ltd.'s official FY 2024-25 sales disclosures.
 
-![Dashboard](dashboard.png)
+
+
 
 ## Objective
 Analyze monthly sales volume, domestic vs export mix, and segment-level performance compared with FY 2023-24.

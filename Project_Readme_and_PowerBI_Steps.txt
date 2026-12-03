@@ -57,5 +57,4 @@ Official Maruti Suzuki monthly sales press releases and FY 2024-25 annual sales 
 PORTFOLIO DESCRIPTION
 Built an interactive Power BI dashboard using Maruti Suzuki India Ltd.'s official FY 2024-25 sales disclosures. Analyzed 12 months of sales volume, domestic and export mix, OEM sales, and annual vehicle-segment performance; created KPI cards and trend/segment visuals to support business performance review.
 
-INTERVIEW EXPLANATION
-"I used official monthly sales disclosures from Maruti Suzuki. I structured the data into monthly sales and annual segment tables, checked that monthly totals reconcile to the reported annual total, and designed a Power BI dashboard to compare sales trends, domestic and export contribution, and segment performance. The analysis is based on units sold, not revenue."
+
